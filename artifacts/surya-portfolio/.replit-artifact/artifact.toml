@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Surya Pratap Portfolio"
+description = "A personal portfolio website for Surya Pratap, showcasing AI and web development interests, skills, projects, and contact links."
+version = "1.0.0"
+id = "artifacts/surya-portfolio"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22656
+
+[services.development]
+run = "pnpm --filter @workspace/surya-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/surya-portfolio", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/surya-portfolio/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22656"
+BASE_PATH = "/"
