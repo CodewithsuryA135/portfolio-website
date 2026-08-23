@@ -51,7 +51,7 @@ function Reveal({
 function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [copied, setCopied] = useState(false);
-  const placeholderEmail = "replace-with-email@example.com";
+  const contactEmail = "suryapratap0062@gmail.com";
 
   const scrollTo = (id: string) => {
     setMenuOpen(false);
@@ -60,7 +60,7 @@ function Home() {
 
   const copyEmail = async () => {
     try {
-      await navigator.clipboard.writeText(placeholderEmail);
+      await navigator.clipboard.writeText(contactEmail);
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1800);
     } catch {
@@ -202,19 +202,19 @@ function Home() {
           <div className="contact-details">
             <p>
               Have a thoughtful question, an interesting problem, or a reason
-              to compare notes? Reach out through the placeholders below — they
-              are ready to be replaced with the real links.
+              to compare notes? Reach out through the details below — they are
+              ready when you are.
             </p>
             <div className="contact-link-row">
               <span>email</span>
-              <a href={`mailto:${placeholderEmail}`} data-testid="link-email-placeholder">{placeholderEmail}</a>
-              <button className="copy-button" onClick={copyEmail} data-testid="button-copy-email" aria-label="Copy placeholder email">
+              <a href={`mailto:${contactEmail}`} data-testid="link-email">{contactEmail}</a>
+              <button className="copy-button" onClick={copyEmail} data-testid="button-copy-email" aria-label="Copy email address">
                 {copied ? "copied" : <Copy size={13} />}
               </button>
             </div>
             <div className="contact-link-row">
               <span>linkedin</span>
-              <a href="https://www.linkedin.com/in/replace-with-profile" target="_blank" rel="noreferrer" data-testid="link-linkedin-placeholder">replace-with-profile</a>
+              <a href="https://www.linkedin.com/in/surya-pratap-892614420" target="_blank" rel="noreferrer" data-testid="link-linkedin">linkedin.com/in/surya-pratap-892614420</a>
             </div>
           </div>
         </Reveal>
@@ -222,7 +222,7 @@ function Home() {
 
       <footer className="footer">
         <span><span className="footer-mark">SP</span> / Surya Pratap</span>
-        <span>made with curiosity · 2025</span>
+        <span>made with curiosity · 2026</span>
         <span>04 / end of signal</span>
       </footer>
     </main>
